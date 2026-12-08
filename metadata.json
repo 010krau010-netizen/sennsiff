@@ -1,0 +1,8 @@
+{
+  "name": "Remix SensiLab FF",
+  "description": "Calibrador interactivo de sensibilidad para Free Fire optimizado para Xiaomi Redmi Note 13 4G mediante pruebas reales de arrastre táctil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
